@@ -31,7 +31,8 @@ jobs:
 
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
-          go-version-file: ${{ matrix.module }}/go.mod
+          # Scan the patched standard library while preserving each module's minimum Go version.
+          go-version: '1.27.5'
           cache-dependency-path: |
             ${{ matrix.module }}/go.mod
             ${{ matrix.module }}/go.sum
