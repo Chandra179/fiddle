@@ -1,6 +1,6 @@
 module i18n
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/nicksnyder/go-i18n/v2 v2.6.1
